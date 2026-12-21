@@ -7,12 +7,13 @@ node on your Home Assistant host. It wraps the official `cloudflare/mesh` image
 
 ## Installation
 
-1. In Home Assistant, go to **Settings** > **Apps** > **App store**.
-2. Add `https://github.com/jondycz/ha-cloudflare-mesh` as a custom repository.
-3. Install **Cloudflare Mesh**.
-4. Enter the Mesh node token from the Cloudflare dashboard and start the app.
+[![Show add-on](https://my.home-assistant.io/badges/supervisor_addon.svg)](https://my.home-assistant.io/redirect/supervisor_addon/?addon=7bb7d4f5_cloudflare-mesh&repository_url=https%3A%2F%2Fgithub.com%2Fjondycz%2Fha-cloudflare-mesh)
 
-See [cloudflare-mesh/DOCS.md](cloudflare-mesh/DOCS.md) for configuration.
+1. Open Home Assistant.
+2. Go to **Settings** > **Apps**.
+3. Open the app store.
+4. Add this repository as a custom repository.
+5. Install `Cloudflare Mesh`.
 
 Cloudflare and the Cloudflare logo are trademarks of Cloudflare, Inc. This
 project is not affiliated with or endorsed by Cloudflare, Inc.
